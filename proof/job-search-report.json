@@ -1,12 +1,12 @@
 {
   "status": "PASS",
-  "generated_at_utc": "2026-12-18T09:59:34.495277+00:00",
+  "generated_at_utc": "2026-12-19T09:34:12.420660+00:00",
   "queries_attempted": 20,
   "queries_succeeded": 20,
   "query_failures": [],
-  "relevant_leads": 8,
+  "relevant_leads": 7,
   "official_career_site_leads": 0,
-  "job_board_leads": 1,
+  "job_board_leads": 0,
   "leads_with_public_recruiting_email": 2,
   "outputs": [
     "job-results/latest_jobs.json",
@@ -14,20 +14,15 @@
     "job-results/latest_job_emails.csv",
     "job-results/latest_jobs.md"
   ],
-  "raw_search_leads": 8,
+  "raw_search_leads": 7,
   "strict_live_hits": 0,
   "source_verified_hits": 8,
   "final_evidence_backed_leads": 8,
   "rejected_weak_hits": [
     {
-      "title": "E3D - LinkedIn",
-      "url": "https://www.linkedin.com/company/e3d-online",
-      "reason": "job-board result does not point to a job-detail path"
-    },
-    {
-      "title": "Engineering design software solutions - AVEVA",
-      "url": "https://www.aveva.com/en/solutions/engineering/engineering-and-design/",
-      "reason": "title lacks target piping/E3D role"
+      "title": "What Is Piping? Complete Beginner Guide to Piping Engineering",
+      "url": "https://mypipingnotes.com/what-is-piping/",
+      "reason": "source is not an official career page or job-detail page"
     },
     {
       "title": "AVEVA E3D Design engineering software",
@@ -35,24 +30,24 @@
       "reason": "known informational/training domain"
     },
     {
-      "title": "What Is Piping? Complete Beginner Guide to Piping Engineering",
-      "url": "https://mypipingnotes.com/what-is-piping/",
+      "title": "What Is Piping – A Blog to learn Piping, Mechanical, and Process ...",
+      "url": "https://whatispiping.com/",
+      "reason": "known informational/training domain"
+    },
+    {
+      "title": "Explore the World of Piping",
+      "url": "https://www.wermac.org/index.html",
       "reason": "source is not an official career page or job-detail page"
     },
     {
-      "title": "Piping Design Basics – What Is Piping",
-      "url": "https://whatispiping.com/category/piping-design-and-layout/",
-      "reason": "known informational/training domain"
+      "title": "Piping - Wikipedia",
+      "url": "https://en.m.wikipedia.org/wiki/Piping",
+      "reason": "source is not an official career page or job-detail page"
     },
     {
       "title": "Piping Design Simplified — Learn Piping Engineering Online",
       "url": "https://pipingdesignsimplified.com/",
       "reason": "source is not an official career page or job-detail page"
-    },
-    {
-      "title": "Piping Engineering Basics | Piping System Explained | Learn Piping from ...",
-      "url": "https://m.youtube.com/watch?v=cdvnVWxiqWI",
-      "reason": "known informational/training domain"
     },
     {
       "title": "What is Piping - The Engineer's Notebook",
