@@ -1,11 +1,11 @@
 # Latest piping job leads
 
-Generated: `2026-12-19T09:34:12.420660+00:00`
+Generated: `2026-12-20T09:40:23.167332+00:00`
 
 - Evidence-backed leads: **8**
 - Confirmed/source-verified register leads: **8**
 - Strict live-search additions: **0**
-- Weak search hits rejected: **7**
+- Weak search hits rejected: **6**
 - Leads with a public application/recruiting email: **2**
 
 > Apply only after reopening the source. A status of `verify_before_applying` means the email was publicly posted, but the vacancy must be reconfirmed before sending personal documents.

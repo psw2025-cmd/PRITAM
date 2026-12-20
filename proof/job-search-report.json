@@ -1,12 +1,12 @@
 {
   "status": "PASS",
-  "generated_at_utc": "2026-12-19T09:34:12.420660+00:00",
+  "generated_at_utc": "2026-12-20T09:40:23.167332+00:00",
   "queries_attempted": 20,
   "queries_succeeded": 20,
   "query_failures": [],
-  "relevant_leads": 7,
+  "relevant_leads": 6,
   "official_career_site_leads": 0,
-  "job_board_leads": 0,
+  "job_board_leads": 1,
   "leads_with_public_recruiting_email": 2,
   "outputs": [
     "job-results/latest_jobs.json",
@@ -14,14 +14,24 @@
     "job-results/latest_job_emails.csv",
     "job-results/latest_jobs.md"
   ],
-  "raw_search_leads": 7,
+  "raw_search_leads": 6,
   "strict_live_hits": 0,
   "source_verified_hits": 8,
   "final_evidence_backed_leads": 8,
   "rejected_weak_hits": [
     {
-      "title": "What Is Piping? Complete Beginner Guide to Piping Engineering",
-      "url": "https://mypipingnotes.com/what-is-piping/",
+      "title": "E3D - LinkedIn",
+      "url": "https://www.linkedin.com/company/e3d-online",
+      "reason": "job-board result does not point to a job-detail path"
+    },
+    {
+      "title": "Process Piping Fundamentals, Codes and Standards",
+      "url": "https://www.cedengineering.com/userfiles/Process%20Piping%20Fundamentals,%20Codes%20and%20Standards%20%20-%20Module%201.pdf",
+      "reason": "source is not an official career page or job-detail page"
+    },
+    {
+      "title": "Explore the World of Piping",
+      "url": "https://www.wermac.org/index.html",
       "reason": "source is not an official career page or job-detail page"
     },
     {
@@ -30,28 +40,13 @@
       "reason": "known informational/training domain"
     },
     {
-      "title": "What Is Piping – A Blog to learn Piping, Mechanical, and Process ...",
-      "url": "https://whatispiping.com/",
-      "reason": "known informational/training domain"
-    },
-    {
-      "title": "Explore the World of Piping",
-      "url": "https://www.wermac.org/index.html",
+      "title": "What Is Piping? Complete Beginner Guide to Piping Engineering",
+      "url": "https://mypipingnotes.com/what-is-piping/",
       "reason": "source is not an official career page or job-detail page"
     },
     {
-      "title": "Piping - Wikipedia",
-      "url": "https://en.m.wikipedia.org/wiki/Piping",
-      "reason": "source is not an official career page or job-detail page"
-    },
-    {
-      "title": "Piping Design Simplified — Learn Piping Engineering Online",
-      "url": "https://pipingdesignsimplified.com/",
-      "reason": "source is not an official career page or job-detail page"
-    },
-    {
-      "title": "What is Piping - The Engineer's Notebook",
-      "url": "https://engineersnotebook.com/what-is-piping/",
+      "title": "Piping Systems - The Engineering ToolBox",
+      "url": "https://www.engineeringtoolbox.com/piping-tubing-systems-t_6.html",
       "reason": "source is not an official career page or job-detail page"
     }
   ],
