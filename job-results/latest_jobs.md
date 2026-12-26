@@ -1,6 +1,6 @@
 # Latest piping job leads
 
-Generated: `2026-12-25T10:59:30.063108+00:00`
+Generated: `2026-12-26T10:29:49.225462+00:00`
 
 - Evidence-backed leads: **8**
 - Confirmed/source-verified register leads: **8**

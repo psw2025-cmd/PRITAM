@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "generated_at_utc": "2026-12-25T10:59:30.063108+00:00",
+  "generated_at_utc": "2026-12-26T10:29:49.225462+00:00",
   "queries_attempted": 20,
   "queries_succeeded": 20,
   "query_failures": [],
@@ -20,8 +20,8 @@
   "final_evidence_backed_leads": 8,
   "rejected_weak_hits": [
     {
-      "title": "What Is Piping? Complete Beginner Guide to Piping Engineering",
-      "url": "https://mypipingnotes.com/what-is-piping/",
+      "title": "Process Piping Fundamentals, Codes and Standards",
+      "url": "https://www.cedengineering.com/userfiles/Process%20Piping%20Fundamentals,%20Codes%20and%20Standards%20%20-%20Module%201.pdf",
       "reason": "source is not an official career page or job-detail page"
     },
     {
@@ -30,9 +30,9 @@
       "reason": "source is not an official career page or job-detail page"
     },
     {
-      "title": "Piping Design Basics – What Is Piping",
-      "url": "https://whatispiping.com/category/piping-design-and-layout/",
-      "reason": "known informational/training domain"
+      "title": "What Is Piping? Complete Beginner Guide to Piping Engineering",
+      "url": "https://mypipingnotes.com/what-is-piping/",
+      "reason": "source is not an official career page or job-detail page"
     }
   ],
   "skipped_verified_entries": [],
